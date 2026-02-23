@@ -1,0 +1,4 @@
+pywinrm
+requests
+requests-ntlm
+reportlab
