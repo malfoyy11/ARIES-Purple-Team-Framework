@@ -1,6 +1,6 @@
 class DetectionClassifier:
 
-    def classify(self, logs_found, blocked=False):
+    def classify_detection(self, logs_found, blocked=False):
         if blocked:
             return "PREVENTED"
         elif logs_found:
